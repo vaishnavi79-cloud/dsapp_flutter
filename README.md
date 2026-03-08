@@ -1,39 +1,183 @@
-<!-- 
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+🍽️ Canteen Demand Predictor
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages). 
+DSAPP Flutter Project
+Food Demand & Wastage Prediction System for Canteens
 
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages). 
--->
+🎯 Project Objective
 
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+The objective of this project is to reduce food wastage in canteens by tracking daily food preparation and consumption data and using historical patterns to predict future food demand.
 
-## Features
+This system helps canteen staff prepare the right quantity of food, avoiding both shortages and excess waste.
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+🏗 System Architecture
 
-## Getting started
+The system consists of three main components:
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+1️⃣ Flutter Mobile Application (Frontend)
 
-## Usage
+Built using Flutter and Dart, the mobile application allows users to:
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder. 
+Add daily food preparation and consumption data
 
-```dart
-const like = 'sample';
-```
+View historical records
 
-## Additional information
+Analyze food wastage
 
-TODO: Tell users more about the package: where to find more information, how to 
-contribute to the package, how to file issues, what response they can expect 
-from the package authors, and more.
+Get predictions for future food demand
+
+Screens Implemented
+
+🏠 Home Screen
+
+➕ Add Entry Screen
+
+📜 History Screen
+
+📈 Prediction Screen
+
+📊 Summary Screen
+
+2️⃣ Backend API
+
+The backend is deployed on Render Cloud and provides REST APIs.
+
+Backend URL
+
+https://dsappbackend.onrender.com
+API Endpoints
+API	Purpose
+/add-entry	Add daily food data
+/history	Retrieve past records
+/predict	Predict future food demand
+/wastage-summary	Calculate wastage statistics
+3️⃣ Database
+
+The backend stores food data with fields such as:
+
+Field	Description
+date	Date of entry
+item_name	Name of the food item
+prepared_qty	Quantity prepared
+consumed_qty	Quantity consumed
+Wastage Calculation
+wastage = prepared_qty - consumed_qty
+
+This data helps the system understand food demand trends.
+
+⚙️ Application Features
+1️⃣ Add Food Entry
+
+Users can input:
+
+Date
+
+Food Item
+
+Prepared Quantity
+
+Consumed Quantity
+
+The data is stored in the backend database.
+
+2️⃣ History Tracking
+
+Users can view previous records including:
+
+Food item
+
+Prepared quantity
+
+Consumed quantity
+
+Date
+
+This helps in analyzing consumption patterns.
+
+3️⃣ Wastage Summary
+
+The system calculates:
+
+Total food wastage
+
+Average wastage
+
+Most wasted food item
+
+Least wasted food item
+
+This helps identify inefficient food preparation.
+
+4️⃣ Demand Prediction
+
+Using historical data, the system predicts:
+
+Which food items should be prepared more
+
+Which items should be prepared less
+
+This enables data-driven food planning.
+
+📊 Example Workflow
+
+The canteen prepares 100 idlies
+
+Only 80 idlies are consumed
+
+Wastage = 100 - 80 = 20
+
+After collecting data for multiple days, the system learns consumption patterns and may recommend:
+
+👉 Prepare 85 idlies instead of 100
+
+This helps reduce wastage while meeting demand.
+
+🛠 Technologies Used
+Frontend
+
+Flutter
+
+Dart
+
+Material UI
+
+Backend
+
+Python
+
+FastAPI
+
+Database
+
+PostgreSQL
+
+Hosting
+
+Render Cloud
+
+🌍 Benefits of the System
+
+✔ Reduces food wastage
+✔ Saves operational costs for canteens
+✔ Helps in demand planning
+✔ Enables data-driven decision making
+✔ Simple mobile interface for easy use
+
+🚀 Future Improvements
+
+Possible enhancements for this project include:
+
+Integration of advanced AI/ML demand prediction models
+
+Data visualization graphs for food trends
+
+Admin dashboard
+
+Authentication and login system
+
+Notification alerts for shortages
+
+Weekly and monthly wastage reports
+
+📌 One-Line Summary
+
+Canteen Demand Predictor is a mobile application that tracks food preparation and consumption data, analyzes wastage patterns, and predicts future demand to minimize food waste in canteens.
