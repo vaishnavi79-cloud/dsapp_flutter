@@ -1,0 +1,17 @@
+name: dsapp_flutter
+description: Canteen Demand Predictor - Professional UI
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  intl: ^0.18.0
+  fl_chart: ^0.65.0
+  cupertino_icons: ^1.0.5
+
+flutter:
+  uses-material-design: true
